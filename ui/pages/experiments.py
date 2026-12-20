@@ -20,7 +20,7 @@ def render():
         ss.compare = B.compare(int(days), progress=lambda f, t: bar.progress(f, text=f"Simulating {t} · {f * 100:.0f}%"))
         ss.compare_live = True
         bar.empty()
-        st.toast("Experiment finished", icon="✓")
+        st.toast("Experiment finished", icon=":material/check_circle:")
     res = ss.compare
     if not res:
         T.empty("No experiment yet · press Run.")

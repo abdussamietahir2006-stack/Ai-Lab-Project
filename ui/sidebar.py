@@ -50,7 +50,7 @@ def render():
             S.ensure_viva()
             ss.csp_runs, ss.games = {}, None
             S.log("Viva", f"{label} set to {val} · system re-run on the new instance", T.GOLD)
-            st.toast(f"Re-running with {label} = {val}", icon="◆")
+            st.toast(f"Re-running with {label} = {val}", icon=":material/tune:")
             st.rerun()
         if c2.button("Reset", width="stretch"):
             ss.viva = dict(B.BASE)
@@ -70,7 +70,7 @@ def render():
                 ss.slot = ev["slot"]
                 ss.csp_runs["resched"] = {**r["csp"], "event": ev, "message": r["message"]}
                 S.log("Disruption", f"{name} (target {ev['target']}) · {r['message']}", T.CRIMSON, slot=ev["slot"])
-                st.toast(f"{name} at slot {ev['slot']} — {r['message']}", icon="⚡")
+                st.toast(f"{name} at slot {ev['slot']} — {r['message']}", icon=":material/bolt:")
                 st.rerun()
         c1, c2 = st.columns(2)
         if c1.button("Re-schedule", width="stretch"):
@@ -80,7 +80,7 @@ def render():
             ok = not r["violations"]
             S.log("Schedule", f"Re-scheduled from slot {ss.slot} · {r['stats']['assignments']} assignments · "
                   + ("all rules met" if ok else f"{len(r['violations'])} clashes"), T.EMERALD if ok else T.AMBER)
-            st.toast("Schedule rebuilt", icon="✓")
+            st.toast("Schedule rebuilt", icon=":material/check_circle:")
             st.rerun()
         if c2.button("Clear alert", width="stretch"):
             ss.alert, ss.disruption = False, None

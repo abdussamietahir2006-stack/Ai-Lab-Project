@@ -57,8 +57,16 @@ html, body, [data-testid="stAppViewContainer"], .stApp {{ background:{OBSIDIAN} 
 [data-testid="stAppViewContainer"] {{ background:
   radial-gradient(1200px 500px at 85% -10%, rgba(201,169,97,0.07), transparent 60%),
   radial-gradient(900px 400px at -10% 110%, rgba(201,169,97,0.05), transparent 60%), {OBSIDIAN} !important; }}
-#MainMenu, header[data-testid="stHeader"], footer, [data-testid="stToolbar"], [data-testid="stDecoration"],
-[data-testid="stStatusWidget"] {{ display:none !important; }}
+#MainMenu, footer, [data-testid="stToolbarActions"], [data-testid="stMainMenu"], [data-testid="stAppDeployButton"],
+[data-testid="stDecoration"], [data-testid="stStatusWidget"] {{ display:none !important; }}
+/* keep the header (it holds the sidebar re-open button) but make it invisible and click-through */
+header[data-testid="stHeader"] {{ background:transparent !important; height:2.6rem; pointer-events:none; }}
+header[data-testid="stHeader"] [data-testid="stToolbar"] {{ background:transparent !important; }}
+[data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapseButton"] button {{ pointer-events:auto;
+  color:{GOLD} !important; }}
+[data-testid="stExpandSidebarButton"] {{ background:{GRAPHITE} !important; border:1px solid {GOLD} !important;
+  border-radius:999px !important; box-shadow:0 0 12px rgba(201,169,97,.35); }}
+[data-testid="stExpandSidebarButton"] svg, [data-testid="stSidebarCollapseButton"] svg {{ fill:{GOLD} !important; color:{GOLD} !important; }}
 .block-container {{ padding: 1.6rem 2.6rem 4.6rem 2.6rem !important; max-width: 100% !important;
   animation: fadeIn .55s ease both; }}
 @keyframes fadeIn {{ from {{ opacity:0; transform: translateY(6px); }} to {{ opacity:1; transform:none; }} }}
