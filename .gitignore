@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+~$*
+.DS_Store
+src/dashboard.py
+src/ui_kit.py

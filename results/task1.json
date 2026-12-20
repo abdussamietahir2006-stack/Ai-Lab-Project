@@ -1,0 +1,186 @@
+{
+  "stamp": "Raja Muhammad Abdussamie Tahir (502890) | Arsal Zaheer (534669) | M Usman (502542) | Naveera Farhan (502364)",
+  "nodes": [
+    {
+      "depth": 1,
+      "minimax": 6,
+      "alphabeta": 6,
+      "saved_pct": 0.0,
+      "minimax_s": 0.0,
+      "alphabeta_s": 0.0,
+      "same_move": true
+    },
+    {
+      "depth": 2,
+      "minimax": 16,
+      "alphabeta": 13,
+      "saved_pct": 18.8,
+      "minimax_s": 0.0,
+      "alphabeta_s": 0.0,
+      "same_move": true
+    },
+    {
+      "depth": 3,
+      "minimax": 60,
+      "alphabeta": 39,
+      "saved_pct": 35.0,
+      "minimax_s": 0.0,
+      "alphabeta_s": 0.0,
+      "same_move": true
+    },
+    {
+      "depth": 4,
+      "minimax": 214,
+      "alphabeta": 80,
+      "saved_pct": 62.6,
+      "minimax_s": 0.001,
+      "alphabeta_s": 0.0,
+      "same_move": true
+    },
+    {
+      "depth": 5,
+      "minimax": 879,
+      "alphabeta": 218,
+      "saved_pct": 75.2,
+      "minimax_s": 0.004,
+      "alphabeta_s": 0.001,
+      "same_move": true
+    },
+    {
+      "depth": 6,
+      "minimax": 3254,
+      "alphabeta": 446,
+      "saved_pct": 86.3,
+      "minimax_s": 0.013,
+      "alphabeta_s": 0.002,
+      "same_move": true
+    }
+  ],
+  "tuning": [
+    {
+      "weights": {
+        "goal": 10.0,
+        "rival": 3.0,
+        "fuel": 0.5,
+        "delivered": 60.0
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 10,
+        "rival": 0,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 10,
+        "rival": 8,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 5,
+        "rival": 3,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 20,
+        "rival": 3,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 10,
+        "rival": 3,
+        "fuel": 2.0,
+        "delivered": 30
+      },
+      "wins": 23,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 5,
+        "rival": 12,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 20,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 2,
+        "rival": 10,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 20,
+      "games": 30
+    },
+    {
+      "weights": {
+        "goal": 10,
+        "rival": 15,
+        "fuel": 0.5,
+        "delivered": 60
+      },
+      "wins": 20,
+      "games": 30
+    }
+  ],
+  "best_weights": {
+    "goal": 10.0,
+    "rival": 3.0,
+    "fuel": 0.5,
+    "delivered": 60.0
+  },
+  "games": 30,
+  "counts": {
+    "win": 15,
+    "draw": 5,
+    "loss": 10
+  },
+  "ci": {
+    "win": [
+      0.5,
+      0.332,
+      0.668
+    ],
+    "draw": [
+      0.167,
+      0.073,
+      0.336
+    ],
+    "loss": [
+      0.333,
+      0.192,
+      0.512
+    ]
+  },
+  "replans": 55,
+  "moves": 345,
+  "replan_rate": 0.15942028985507245,
+  "slip": 0.14,
+  "rival": "chaser",
+  "rival_depth": 6
+}

@@ -1,0 +1,912 @@
+{
+  "stamp": "Raja Muhammad Abdussamie Tahir (502890) | Arsal Zaheer (534669) | M Usman (502542) | Naveera Farhan (502364)",
+  "days": 10,
+  "summary": [
+    {
+      "config": "C0",
+      "on_time_mean": 0.6180327868852459,
+      "cost_mean": 7925.472,
+      "intercepts_mean": 7.9,
+      "on_time_ci": 0.042481186022762234,
+      "cost_ci": 537.3817706262106,
+      "intercepts_ci": 2.8900969875870293
+    },
+    {
+      "config": "C1",
+      "on_time_mean": 0.6573770491803279,
+      "cost_mean": 6011.15,
+      "intercepts_mean": 3.7,
+      "on_time_ci": 0.05649901863898766,
+      "cost_ci": 411.41442245722703,
+      "intercepts_ci": 1.81756347037723
+    },
+    {
+      "config": "C2",
+      "on_time_mean": 0.6524590163934426,
+      "cost_mean": 6009.284,
+      "intercepts_mean": 5.0,
+      "on_time_ci": 0.049384211952389685,
+      "cost_ci": 326.9347463268384,
+      "intercepts_ci": 1.469918709428709
+    }
+  ],
+  "per_day": {
+    "C0": [
+      {
+        "day": 1,
+        "config": "C0",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 40,
+        "on_time": 0.6557377049180327,
+        "cost": 7948.28,
+        "intercepts": 0,
+        "reschedules": 3,
+        "slips": 44,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 38,
+        "on_time": 0.6229508196721312,
+        "cost": 7881.959999999999,
+        "intercepts": 6,
+        "reschedules": 3,
+        "slips": 41,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "config": "C0",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 31,
+        "on_time": 0.5081967213114754,
+        "cost": 8595.58,
+        "intercepts": 6,
+        "reschedules": 3,
+        "slips": 44,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "config": "C0",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 36,
+        "on_time": 0.5901639344262295,
+        "cost": 8663.32,
+        "intercepts": 8,
+        "reschedules": 3,
+        "slips": 48,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 36,
+        "on_time": 0.5901639344262295,
+        "cost": 7918.92,
+        "intercepts": 15,
+        "reschedules": 3,
+        "slips": 42,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 37,
+        "on_time": 0.6065573770491803,
+        "cost": 7600.06,
+        "intercepts": 12,
+        "reschedules": 3,
+        "slips": 39,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 42,
+        "on_time": 0.6885245901639344,
+        "cost": 7579.159999999999,
+        "intercepts": 10,
+        "reschedules": 3,
+        "slips": 48,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "config": "C0",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 36,
+        "on_time": 0.5901639344262295,
+        "cost": 8679.1,
+        "intercepts": 9,
+        "reschedules": 3,
+        "slips": 28,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 37,
+        "on_time": 0.6065573770491803,
+        "cost": 8247.619999999999,
+        "intercepts": 6,
+        "reschedules": 3,
+        "slips": 45,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "config": "C0",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 44,
+        "on_time": 0.7213114754098361,
+        "cost": 6140.719999999999,
+        "intercepts": 7,
+        "reschedules": 3,
+        "slips": 34,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "day": 1,
+        "config": "C1",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 39,
+        "on_time": 0.639344262295082,
+        "cost": 6975.779999999998,
+        "intercepts": 5,
+        "reschedules": 3,
+        "slips": 39,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 39,
+        "on_time": 0.639344262295082,
+        "cost": 5643.4,
+        "intercepts": 0,
+        "reschedules": 3,
+        "slips": 41,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "config": "C1",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 33,
+        "on_time": 0.5409836065573771,
+        "cost": 6316.5199999999995,
+        "intercepts": 7,
+        "reschedules": 3,
+        "slips": 29,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "config": "C1",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 37,
+        "on_time": 0.6065573770491803,
+        "cost": 6916.660000000001,
+        "intercepts": 4,
+        "reschedules": 3,
+        "slips": 35,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 44,
+        "on_time": 0.7213114754098361,
+        "cost": 5532.6,
+        "intercepts": 6,
+        "reschedules": 3,
+        "slips": 38,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 42,
+        "on_time": 0.6885245901639344,
+        "cost": 5948.879999999999,
+        "intercepts": 1,
+        "reschedules": 3,
+        "slips": 35,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 43,
+        "on_time": 0.7049180327868853,
+        "cost": 5516.119999999999,
+        "intercepts": 3,
+        "reschedules": 3,
+        "slips": 41,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "config": "C1",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 38,
+        "on_time": 0.6229508196721312,
+        "cost": 5840.66,
+        "intercepts": 1,
+        "reschedules": 3,
+        "slips": 32,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 36,
+        "on_time": 0.5901639344262295,
+        "cost": 6104.16,
+        "intercepts": 3,
+        "reschedules": 3,
+        "slips": 41,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "config": "C1",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 50,
+        "on_time": 0.819672131147541,
+        "cost": 5316.719999999999,
+        "intercepts": 7,
+        "reschedules": 3,
+        "slips": 27,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "day": 1,
+        "config": "C2",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 42,
+        "on_time": 0.6885245901639344,
+        "cost": 6844.860000000001,
+        "intercepts": 8,
+        "reschedules": 3,
+        "slips": 33,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 39,
+        "on_time": 0.639344262295082,
+        "cost": 5637.679999999999,
+        "intercepts": 5,
+        "reschedules": 3,
+        "slips": 28,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "config": "C2",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 35,
+        "on_time": 0.5737704918032787,
+        "cost": 6314.079999999999,
+        "intercepts": 5,
+        "reschedules": 3,
+        "slips": 36,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "config": "C2",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 34,
+        "on_time": 0.5573770491803278,
+        "cost": 6569.799999999999,
+        "intercepts": 6,
+        "reschedules": 3,
+        "slips": 35,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 41,
+        "on_time": 0.6721311475409836,
+        "cost": 5785.08,
+        "intercepts": 2,
+        "reschedules": 3,
+        "slips": 36,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 41,
+        "on_time": 0.6721311475409836,
+        "cost": 5952.58,
+        "intercepts": 4,
+        "reschedules": 3,
+        "slips": 35,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 7,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 41,
+        "on_time": 0.6721311475409836,
+        "cost": 5618.04,
+        "intercepts": 7,
+        "reschedules": 3,
+        "slips": 39,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 8,
+        "config": "C2",
+        "weather": "rain",
+        "parcels": 61,
+        "delivered_on_time": 37,
+        "on_time": 0.6065573770491803,
+        "cost": 6040.48,
+        "intercepts": 4,
+        "reschedules": 3,
+        "slips": 22,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 9,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 39,
+        "on_time": 0.639344262295082,
+        "cost": 5975.0,
+        "intercepts": 2,
+        "reschedules": 3,
+        "slips": 27,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      },
+      {
+        "day": 10,
+        "config": "C2",
+        "weather": "clear",
+        "parcels": 61,
+        "delivered_on_time": 49,
+        "on_time": 0.8032786885245902,
+        "cost": 5355.24,
+        "intercepts": 7,
+        "reschedules": 3,
+        "slips": 28,
+        "events": [
+          {
+            "slot": 3,
+            "event": "rival_swarm",
+            "target": 3
+          },
+          {
+            "slot": 4,
+            "event": "rush_parcel",
+            "target": 5
+          },
+          {
+            "slot": 7,
+            "event": "vehicle_breakdown",
+            "target": 1
+          }
+        ]
+      }
+    ]
+  },
+  "slot_time": 260.0
+}

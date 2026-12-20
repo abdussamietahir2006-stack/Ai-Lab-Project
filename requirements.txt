@@ -1,0 +1,11 @@
+# CS-370 Smart City Delivery Control Tower
+# Raja Muhammad Abdussamie Tahir (502890) · Arsal Zaheer (534669) · M Usman (502542) · Naveera Farhan (502364)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.9
+pgmpy>=1.0          # used only to build the network and for exact inference (allowed by the brief)
+streamlit>=1.50     # dashboard
+pillow>=10.0
+python-docx>=1.1    # report builder
+# The LLM dispatcher calls Gemini over plain HTTPS (urllib), so no SDK is needed.

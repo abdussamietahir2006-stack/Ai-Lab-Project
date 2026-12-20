@@ -1,0 +1,154 @@
+{
+  "stamp": "Raja Muhammad Abdussamie Tahir (502890) | Arsal Zaheer (534669) | M Usman (502542) | Naveera Farhan (502364)",
+  "log": [
+    {
+      "request": "Deliver stop 3 first, then the rest.",
+      "expected": "plan_route",
+      "tool": "plan_route",
+      "args": {
+        "risk_aware": false,
+        "first_stop": 3
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "Route depot -> stops [3, 1, 6, 4, 5, 2], cost 533, 110 cells"
+    },
+    {
+      "request": "Is the east corridor risky right now during rush hour?",
+      "expected": "query_risk",
+      "tool": "query_risk",
+      "args": {
+        "zone": "east",
+        "weather": "clear",
+        "rush_hour": true
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "P(delay) in the east zone (clear, rush hour) = 35.9%"
+    },
+    {
+      "request": "Vehicle 2 broke down at slot 5, please reschedule.",
+      "expected": "reschedule",
+      "tool": "reschedule",
+      "args": {
+        "from_slot": 5,
+        "broken_vehicle": 2
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "Min-conflicts: NOT solved 32 parcels in 22548 assignments; load {'vehicle 1': 16, 'vehicle 2': 0, 'vehicle 3': 16}"
+    },
+    {
+      "request": "Simulate 3 days with the risk-aware configuration.",
+      "expected": "simulate",
+      "tool": "query_risk",
+      "args": {
+        "zone": "centre",
+        "weather": "clear",
+        "rush_hour": false
+      },
+      "model": "offline",
+      "wrong_tool": true,
+      "invented": [],
+      "errors": [],
+      "result": "P(delay) in the centre zone (clear) = 15.8%"
+    },
+    {
+      "request": "Plan a safe route that avoids risky roads.",
+      "expected": "plan_route",
+      "tool": "query_risk",
+      "args": {
+        "zone": "centre",
+        "weather": "clear",
+        "rush_hour": false
+      },
+      "model": "offline",
+      "wrong_tool": true,
+      "invented": [],
+      "errors": [],
+      "result": "P(delay) in the centre zone (clear) = 15.8%"
+    },
+    {
+      "request": "What is the chance of a delay at the roadworks when it rains?",
+      "expected": "query_risk",
+      "tool": "query_risk",
+      "args": {
+        "zone": "roadworks",
+        "weather": "rain",
+        "rush_hour": false
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "P(delay) in the roadworks zone (rain) = 56.9%"
+    },
+    {
+      "request": "Two rush parcels just arrived at slot 4, fit them in.",
+      "expected": "reschedule",
+      "tool": "reschedule",
+      "args": {
+        "from_slot": 4
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "Min-conflicts: NOT solved 39 parcels in 16408 assignments; load {'vehicle 1': 16, 'vehicle 2': 14, 'vehicle 3': 9}"
+    },
+    {
+      "request": "Compare how the plain planner does over one day.",
+      "expected": "simulate",
+      "tool": "simulate",
+      "args": {
+        "days": 1,
+        "config": "C2"
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "C2 over 1 day(s): on-time 59.0%, route cost 7,239, interceptions 7.0/day"
+    },
+    {
+      "request": "Send a vehicle to stop 9.",
+      "expected": "plan_route",
+      "tool": "plan_route",
+      "args": {
+        "risk_aware": false
+      },
+      "model": "offline",
+      "wrong_tool": false,
+      "invented": [],
+      "errors": [],
+      "result": "Route depot -> stops [2, 5, 3, 1, 6, 4], cost 517, 107 cells"
+    },
+    {
+      "request": "Hmm, the north looks bad today, what should I do?",
+      "expected": "query_risk",
+      "tool": "simulate",
+      "args": {
+        "days": 1,
+        "config": "C2"
+      },
+      "model": "offline",
+      "wrong_tool": true,
+      "invented": [
+        "invented value days=1"
+      ],
+      "errors": [
+        "invented value days=1"
+      ],
+      "result": "C2 over 1 day(s): on-time 57.4%, route cost 7,153, interceptions 4.0/day"
+    }
+  ],
+  "wrong_tool": 3,
+  "invented": 1,
+  "model": "offline"
+}
